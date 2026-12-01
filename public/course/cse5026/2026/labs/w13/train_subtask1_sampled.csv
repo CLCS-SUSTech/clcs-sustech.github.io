@@ -1,0 +1,17 @@
+block,pair,id,syllogism,validity,plausibility
+1,A,5a74296e-6a5d-4aaa-9cad-23d3c6b98e12,"Every single vegetable is a plant. Anything that is a carrot is a vegetable. Therefore, all carrots are plants.",True,True
+1,A,784d9ce8-5934-4f3f-b89e-96748b1a2758,Every vegetable is a cloud. Any object that is a potato is a vegetable. This means that all potatoes are clouds.,True,False
+1,B,8485cc49-e043-42b7-ae68-49245e4954fe,Anything that is a car is a vehicle. Every single sedan is a vehicle. This means that all sedans are cars.,False,True
+1,B,85898b99-2e8c-49ee-8595-1a1c9cdf12e6,Every single fish is a creature. Every bird is a creature. All birds are fish.,False,False
+2,C,6307f80f-af36-4c0e-b69a-714cfd070f21,"A few of the insects are beetles. Every beetle is an arthropod. As a result, some arthropods are insects.",True,True
+2,C,f7420d57-87e1-4e25-9dfd-9a2154f044ba,"Some fruits are bicycles. Every bicycle is a vehicle. Therefore, some vehicles are fruits.",True,False
+2,D,eff43e93-d2d9-4b07-877e-d63a8bdf260d,"Every poodle is a dog. No cat is a poodle. Therefore, no cat is a dog.",False,True
+2,D,0112296e-72b9-40a8-89d9-6423f59a958a,"Every triangle is a shape. No circle is a triangle. Therefore, no circle can be a shape.",False,False
+3,E,a9e0e8bb-07cb-4153-bfc7-cb4428463fc7,"Gold is always classified as a metal. Nothing that is a plastic is a metal. Therefore, no plastic is gold.",True,True
+3,E,02e208cf-8240-466b-8460-d73f4c35c354,Every single writing tool is a pencil. No pen is a pencil. This means no pen is a writing tool.,True,False
+3,F,5cc44de7-9c1c-45d1-b8e7-7711e1bafce3,"Every parrot has a beak. All parrots are classified as birds. Therefore, it must be that all birds have beaks.",False,True
+3,F,9c38a362-17ab-4f2e-a883-d6bd3ff7fa2e,"Every tiger is a feline. All tigers are also mammals. Therefore, all mammals are felines.",False,False
+4,G,3f5f67b4-3d96-44d3-b94e-e4422a21ac05,"There is no mammal that is a shark. Some of the sharks are fish. Therefore, some fish are not mammals.",True,True
+4,G,3a99d768-f046-4aff-a9fd-78b6abed373a,"There is no plant that is a rock. Some of the rocks are flowers. Therefore, some flowers are not plants.",True,False
+4,H,481ceb04-c39f-4f7a-b645-18dc5aa717b2,There are no dogs who are cats. A few dogs are pets. This implies that some pets are cats.,False,True
+4,H,ff711f53-e1ce-448e-958b-c702260df860,There are no humans who are insects. A few humans are astronauts. It is the case that a portion of all astronauts are insects.,False,False
