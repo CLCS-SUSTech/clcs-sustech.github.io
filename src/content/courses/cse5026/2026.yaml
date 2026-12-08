@@ -372,6 +372,11 @@ weeks:
         path: course/cse5026/2026/readings/Gross_2002_emotion-regulation.pdf
         kind: reading
         showKindLabel: false
+      - label:
+          zh: 讲义 PDF
+          en: Slides PDF
+        path: course/cse5026/2026/slides/w14/12-emotion.pdf
+        kind: slide
   - week: 15
     dates:
       zh: 理论 12/15 · 实验 12/16
@@ -443,3 +448,4 @@ updatedAt:
   course/cse5026/2026/labs/w13/train_subtask1_sampled.csv: 2026-12-01T14:56:46.280Z
   course/cse5026/2026/labs/w13/readme_en.md: 2026-12-01T14:56:49.769Z
   course/cse5026/2026/labs/w13/readme_zh.md: 2026-12-01T14:56:52.426Z
+  course/cse5026/2026/slides/w14/12-emotion.pdf: 2026-12-08T00:24:33.693Z
