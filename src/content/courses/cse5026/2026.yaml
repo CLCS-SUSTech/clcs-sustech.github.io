@@ -416,6 +416,14 @@ weeks:
           en: Slides PDF
         path: course/cse5026/2026/slides/w15/13-consciousness.pdf
         kind: slide
+      - label:
+          zh: "2607.15495"
+          en: J-Space paper
+        path: https://arxiv.org/abs/2607.15495
+        kind: reading
+    labPaths:
+      - course/cse5026/2026/labs/w15/lab_llm_access.ipynb
+      - course/cse5026/2026/labs/w15/lab_w15_J-Space.pdf
   - week: 16
     dates:
       zh: 理论 12/22 · 实验 12/23
@@ -466,3 +474,5 @@ updatedAt:
   course/cse5026/2026/labs/w14/proposal_example.pdf: 2026-12-09T03:05:31.313Z
   course/cse5026/2026/slides/w15/13-consciousness.pdf: 2026-12-15T01:35:02.979Z
   course/cse5026/2026/readings/w15/2014.Orch OR theory.pdf: 2026-12-15T00:24:54.273Z
+  course/cse5026/2026/labs/w15/lab_llm_access.ipynb: 2026-12-15T14:07:42.567Z
+  course/cse5026/2026/labs/w15/lab_w15_J-Space.pdf: 2026-12-15T14:07:54.306Z
