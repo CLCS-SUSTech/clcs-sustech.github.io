@@ -407,15 +407,15 @@ weeks:
         kind: reading
         showKindLabel: false
       - label:
-          zh: 讲义 PDF
-          en: Slides PDF
-        path: course/cse5026/2026/slides/w15/13-consciousness.pdf
-        kind: slide
-      - label:
           zh: 2014.Orch OR theory
           en: 2014.Orch OR theory
         path: course/cse5026/2026/readings/w15/2014.Orch OR theory.pdf
         kind: reading
+      - label:
+          zh: 讲义 PDF
+          en: Slides PDF
+        path: course/cse5026/2026/slides/w15/13-consciousness.pdf
+        kind: slide
   - week: 16
     dates:
       zh: 理论 12/22 · 实验 12/23
@@ -464,5 +464,5 @@ updatedAt:
   course/cse5026/2026/slides/w14/12-emotion.pdf: 2026-12-08T00:24:33.693Z
   course/cse5026/2026/labs/w14/Project Proposal Guidelines.pdf: 2026-12-09T02:18:11.208Z
   course/cse5026/2026/labs/w14/proposal_example.pdf: 2026-12-09T03:05:31.313Z
-  course/cse5026/2026/slides/w15/13-consciousness.pdf: 2026-12-15T00:24:47.502Z
+  course/cse5026/2026/slides/w15/13-consciousness.pdf: 2026-12-15T01:35:02.979Z
   course/cse5026/2026/readings/w15/2014.Orch OR theory.pdf: 2026-12-15T00:24:54.273Z
