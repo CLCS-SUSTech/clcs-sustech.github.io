@@ -11,9 +11,6 @@ authors:
   - "Can Li"
   - "Yang Xu"
 venue: "arXiv:2609.37304"
-status:
-  zh: "预印本"
-  en: "Preprint"
 paper: "https://arxiv.org/abs/2609.37304"
 code: "https://github.com/binbin2xs/MetaCtrl"
 bibtex: |-

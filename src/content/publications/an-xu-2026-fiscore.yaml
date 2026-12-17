@@ -6,7 +6,6 @@ authors:
   - "Yang Xu"
 venue: "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026, Main Conference)"
 featured: true
-isNew: true
 paper: "https://aclanthology.org/2026.emnlp-main.243/"
 bibtex: |-
   @inproceedings{an-xu-2026-teaching,

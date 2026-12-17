@@ -1,0 +1,14 @@
+slug: neurips-2026-probing
+date: 2026-10-01
+category: publication
+title:
+  zh: NeurIPS +1 中秋节不期而至的礼物🎁
+  en: "NeurIPS +1: An Unexpected Mid-Autumn Festival Gift 🎁"
+excerpt:
+  zh: 祝贺共同一作刘之辰、伦天乐，论文提出用轻量级探针预测训练中 LLM 的下游任务表现。
+  en: Congratulations to co-first authors Zhichen Liu and Tianle Lun; the paper uses lightweight probes to predict in-training LLMs' downstream performance.
+featured: false
+draft: false
+locales:
+  - zh
+  - en

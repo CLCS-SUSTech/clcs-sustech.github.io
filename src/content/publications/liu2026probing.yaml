@@ -1,0 +1,28 @@
+slug: liu2026probing
+year: 2026
+order: -3
+featured: true
+isNew: true
+title: "Fast and Accurate Probing of In-Training LLMs' Downstream Performances"
+authors:
+  - "Zhichen Liu"
+  - "Tianle Lun"
+  - "Yang Xu"
+  - "Zhibin Wen"
+  - "Hao An"
+  - "Yulin Ou"
+  - "Jianhui Xu"
+  - "Hao Zhang"
+  - "Wenyi Fang"
+  - "Yang Zheng"
+venue: "Advances in Neural Information Processing Systems 39 (NeurIPS 2026)"
+paper: "https://neurips.cc/virtual/2026/loc/sydney/poster/151812"
+preprint: "https://arxiv.org/abs/2604.01025"
+bibtex: |-
+  @inproceedings{liu2026probing,
+    title = {Fast and Accurate Probing of In-Training {LLMs}' Downstream Performances},
+    author = {Liu, Zhichen and Lun, Tianle and Xu, Yang and Wen, Zhibin and An, Hao and Ou, Yulin and Xu, Jianhui and Zhang, Hao and Fang, Wenyi and Zheng, Yang},
+    booktitle = {Advances in Neural Information Processing Systems 39 (NeurIPS 2026)},
+    year = {2026},
+    url = {https://arxiv.org/abs/2604.01025}
+  }
